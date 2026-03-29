@@ -1,0 +1,30 @@
+
+.calculadora {
+    width: 220px;
+    margin: 50px auto;
+}
+#display {
+    width: 100%;
+    text-align: right;
+    font-size: 24px;
+    padding: 8px;
+    margin-bottom: 8px;
+    box-sizing: border-box;
+}
+button {
+    width: 48px;
+    height: 48px;
+    font-size: 16px;
+    margin: 2px;
+    cursor: pointer;
+}
+.btn-igual {
+    background-color: #378add;
+    color: white;
+    border: none;
+}
+.btn-limpiar {
+    background-color: #e24b4a;
+    color: white;
+    border: none;
+}

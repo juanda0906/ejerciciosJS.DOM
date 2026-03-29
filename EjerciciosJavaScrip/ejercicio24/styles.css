@@ -1,0 +1,45 @@
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+#contenedor-asientos {
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.fila {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+.asiento {
+    width: 50px;
+    height: 40px;
+    border: none;
+    border-radius: 6px;
+    background-color: green;
+    color: white;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.ocupado {
+    background-color: red;
+    cursor: not-allowed;
+}
+
+.pasillo {
+    width: 20px;
+}
+
+#mensaje {
+    margin-top: 16px;
+    font-size: 15px;
+    font-weight: bold;
+}

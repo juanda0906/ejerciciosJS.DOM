@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Blog Residencias</title>
+</head>
+<body>
+
+    <h2>Tablero del Blog - Residencias Universitarias</h2>
+
+    <!-- Tablero donde aparecen los comentarios -->
+    <textarea id="tablero" rows="8" cols="60" readonly></textarea>
+
+    <br><br>
+
+    <label>Selecciona una residencia:</label>
+    <select id="residencia">
+        <option value="">-- Selecciona --</option>
+        <option value="Copley Quad">Copley Quad</option>
+        <option value="Chesnut Hall">Chesnut Hall</option>
+        <option value="Plaza Mayor">Plaza Mayor</option>
+        <option value="Torre Norte">Torre Norte</option>
+        <option value="Casa del Lago">Casa del Lago</option>
+    </select>
+
+    <label>Tu comentario:</label>
+    <textarea id="comentario" rows="3" cols="40"
+        placeholder="Escribe tu comentario..."></textarea>
+
+    <br><br>
+
+    <button onclick="agregar()">Agregar</button>
+
+    <p id="error" style="color:red;"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ecuación Cuadrática</title>
+</head>
+<body>
+
+    <h2>Calculadora de Ecuación Cuadrática</h2>
+    <p>Encuentra las raíces de una ecuación de la forma:</p>
+    <p><strong>ax² + bx + c = 0</strong></p>
+    <p>a, b y c deben ser enteros entre -99 y +99, y <strong>a</strong> no puede ser cero.</p>
+
+    <label>a:</label>
+    <input type="number" id="a" min="-99" max="99">
+
+    <label>b:</label>
+    <input type="number" id="b" min="-99" max="99">
+
+    <label>c:</label>
+    <input type="number" id="c" min="-99" max="99">
+
+    <br><br>
+
+    <button onclick="calcularRaices()">Calcular raíces</button>
+
+    <p id="resultado"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>

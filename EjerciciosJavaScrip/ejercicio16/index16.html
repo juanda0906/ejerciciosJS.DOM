@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Galería de Imágenes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h2>Amigos del Bosque</h2>
+
+    <!-- Imagen principal grande -->
+    <img id="imgPrincipal" src="animal1.jpg" alt="Imagen principal">
+
+    <!-- Miniaturas -->
+    <div class="miniaturas">
+        <img src="animal1.jpg" onclick="cambiarImagen(this, 'animal1.jpg')" class="activa">
+        <img src="animal2.jpg" onclick="cambiarImagen(this, 'animal2.jpg')">
+        <img src="animal3.jpg" onclick="cambiarImagen(this, 'animal3.jpg')">
+        <img src="animal4.jpg" onclick="cambiarImagen(this, 'animal4.jpg')">
+        <img src="animal5.jpg" onclick="cambiarImagen(this, 'animal5.jpg')">
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

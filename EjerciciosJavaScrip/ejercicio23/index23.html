@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Adivina el Número</title>
+</head>
+<body>
+
+    <h2>Adivina el número secreto</h2>
+    <p>El número está entre 0 y 5. Tienes 3 intentos.</p>
+
+    <label>Tu número:</label>
+    <input type="number" id="numero" min="0" max="5">
+
+    <button onclick="adivinar()">Intentar</button>
+
+    <br><br>
+
+    <textarea id="resultado" rows="5" cols="40" readonly></textarea>
+
+    <br><br>
+
+    <button id="btnReiniciar" onclick="reiniciar()" style="display:none;">
+        Jugar de nuevo
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

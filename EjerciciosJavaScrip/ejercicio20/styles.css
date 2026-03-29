@@ -1,0 +1,13 @@
+#correo {
+    padding: 10px 16px;
+    border-radius: 50px;
+    border: 2px solid gray;
+    font-size: 15px;
+    width: 300px;
+    outline: none;
+}
+
+#mensaje {
+    font-size: 14px;
+    margin-top: 8px;
+}

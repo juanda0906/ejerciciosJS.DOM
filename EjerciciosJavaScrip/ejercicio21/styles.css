@@ -1,0 +1,17 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background-color: #1a1a2e;
+    cursor: none; /* oculta el cursor original */
+    overflow: hidden;
+}
+
+.punto {
+    position: absolute;  /* permite posicionarlo con left y top */
+    width: 14px;
+    height: 14px;
+    border-radius: 50%; /* lo hace círculo */
+    pointer-events: none; /* evita que interfiera con el mouse */
+    transform: translate(-50%, -50%);
+}
+    
